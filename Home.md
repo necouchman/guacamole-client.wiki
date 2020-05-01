@@ -1,1 +1,1 @@
-Welcome to the incubator-guacamole-client wiki!
+Welcome to Nick's Guacamole Client wiki.  I've started this page to record some stuff that I've done that I feel might help the community - and, honestly, me to have it documented.
